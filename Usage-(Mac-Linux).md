@@ -22,4 +22,31 @@ If you're using Plex, there will be a two step process: one will move all of the
 
 ## Headless Mode (No Interaction Mode)
 
-To be written
+With the environment variable `OPO_INTERACTIVE=false` you can run this without user input dialogs, especially if you have configuration already set. This way, you can run it automatically without needing to do anything. This requires environment variables to be set, especially if config.json doesn't exist, e.g.:
+
+| Environment Variable  | Description | Default |
+| --------------------- | ----------- | ------- |
+| OPO_LOG_LEVEL         | Log Level (TRACE, DEBUG, INFO, WARNING, ERROR) | INFO |
+| OPO_INTERACTIVE       | Interactive Mode (No User Dialogs) | `true` |
+| OPO_LOAD_CONFIG       | Load config.json | `true` |
+| OPO_SAVE_CONFIG       | Save config.json | `true` |
+| OPO_INPUT_PATH        | Where to read unsorted .mkv/.mp4 files from | |
+| OPO_OUTPUT_PATH       | Where to put sorted .mkv/.mp4 files (and .nfo/posters if Jellyfin) | |
+| OPO_PLEX_ENABLED      | Is Plex Enabled | `false` (Jellyfin mode) |
+| OPO_PLEX_SERVER       | Plex Server ID | |
+| OPO_PLEX_LIBRARY      | Plex Library Key | |
+| OPO_PLEX_SHOW         | Plex Show GUID | |
+| OPO_PLEX_USE_TOKEN    | Use Authorization Token instead of Username and Password | `false` |
+| OPO_PLEX_AUTH_TOKEN   | Plex Authorization Token | |
+| OPO_PLEX_USERNAME     | Plex Username | |
+| OPO_PLEX_PASSWORD     | Plex Password | |
+| OPO_PLEX_CODE         | Plex 2-Factor Auth Code (if set on account) | |
+| OPO_PLEX_REMEMBER     | Remember Plex Credentials | `false` |
+| OPO_PLEX_WAIT_SECS    | Wait number of seconds for file transfers | `300` |
+
+For example with Jellyfin:
+
+```
+$ export OPO_INTERACTIVE=false
+$ ./scripts/run.sh console
+```
