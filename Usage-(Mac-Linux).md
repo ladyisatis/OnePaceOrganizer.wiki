@@ -26,8 +26,8 @@ With the environment variable `OPO_INTERACTIVE=false` you can run this without u
 
 | Environment Variable  | Description | Default |
 | --------------------- | ----------- | ------- |
-| OPO_LOG_LEVEL         | Log Level (TRACE, DEBUG, INFO, WARNING, ERROR) | INFO |
-| OPO_INTERACTIVE       | Interactive Mode (No User Dialogs) | `true` |
+| OPO_LOG_LEVEL         | Log Level (TRACE, DEBUG, INFO, WARNING, ERROR) | `INFO` |
+| OPO_INTERACTIVE       | Interactive Mode (Show User Dialogs) | `true` |
 | OPO_LOAD_CONFIG       | Load config.json | `true` |
 | OPO_SAVE_CONFIG       | Save config.json | `true` |
 | OPO_INPUT_PATH        | Where to read unsorted .mkv/.mp4 files from | |
