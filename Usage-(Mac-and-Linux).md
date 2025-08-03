@@ -4,9 +4,9 @@ For the following, you will need Python 3.13+. Newer Macs should have this alrea
 
 Run the following from the `OnePaceOrganizer` directory in Terminal:
 
-**Qt GUI:** `chmod +x ./scripts/run.sh && ./scripts/run.sh gui`
+**Qt GUI:** `./scripts/run.sh gui`
 
-**Terminal UI:** `chmod +x ./scripts/run.sh && ./scripts/run.sh console`
+**Terminal UI:** `./scripts/run.sh console`
 
 1. Create a folder containing nothing except the `.mkv` (or `.mp4`) files. By default, it'll assume you've made a folder named `in` in the same directory as the `.exe` (if using Windows release) or one folder up from `src`.
 2. Extract the `.zip` and run the `.exe` on Windows, or via Python via the instructions above.
@@ -32,6 +32,8 @@ With the environment variable `OPO_INTERACTIVE=false` you can run this without u
 | OPO_SAVE_CONFIG       | Save config.json | `true` |
 | OPO_INPUT_PATH        | Where to read unsorted .mkv/.mp4 files from | |
 | OPO_OUTPUT_PATH       | Where to put sorted .mkv/.mp4 files (and .nfo/posters if Jellyfin) | |
+| OPO_FILE_ACTION       | Action to take on unsorted file when processing (0 for Move, 1 for Copy, 2 for Symlink, 3 for Hardlink) | `0` |
+| OPO_WORKERS           | Worker threads for I/O processses | `max(8, process_cpu_count)` |
 | OPO_PLEX_ENABLED      | Is Plex Enabled | `false` (Jellyfin mode) |
 | OPO_PLEX_SERVER       | Plex Server ID | |
 | OPO_PLEX_LIBRARY      | Plex Library Key | |
