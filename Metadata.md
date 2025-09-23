@@ -50,3 +50,18 @@ If there's two clashing CRC32's:
 If there are new One Pace releases that the automatic updater misses, send a [Pull Request](https://github.com/ladyisatis/OnePaceOrganizer/pulls) with the added `.yml` in the `data/episodes` folder. Already-existing `.yml` files do not get overwritten by the automatic metadata updater.
 
 Note that future One Pace releases are allowed to be submitted as well, though if the CRC32 isn't known, it can be submitted in the format `Season_99_Episode_99.yml` where 99 in both the season and episode is replaced with the actual season number and episode number with no leading zeroes. Any future releases will be renamed once the actual video file is out and the CRC32 is known.
+
+## Can I use the metadata this generates, but in my program?
+
+Yes, you don't need to ask! This program is licensed under the MIT license so take whatever you want from the source code as well. There are three separate files that are always kept up to date in case you want to develop something:
+
+- **data.json**: Main file that gets updated and referenced.
+  - [https://raw.githubusercontent.com/ladyisatis/OnePaceOrganizer/refs/heads/main/metadata/data.json](https://raw.githubusercontent.com/ladyisatis/OnePaceOrganizer/refs/heads/main/metadata/data.json)
+- **data.min.json**: More compact version of `data.json` that strips out spacing. (321KB for the main file becomes 251KB here.)
+  - [https://raw.githubusercontent.com/ladyisatis/OnePaceOrganizer/refs/heads/main/metadata/data.min.json](https://raw.githubusercontent.com/ladyisatis/OnePaceOrganizer/refs/heads/main/metadata/data.min.json)
+- **data.yml**: Main file but in YAML form instead of JSON form.
+  - [https://raw.githubusercontent.com/ladyisatis/OnePaceOrganizer/refs/heads/main/metadata/data.json](https://raw.githubusercontent.com/ladyisatis/OnePaceOrganizer/refs/heads/main/metadata/data.json)
+
+The most pertinent values for this will be `last_update` which is compatible with Python's datetime parser, `last_update_ts` which is compatible with JavaScript's `new Date` parser, and `base_url` in case the metadata provider location changes and there needs to be a reference point for downloading posters.
+
+Note that version 1.0.0, the format of the amalgamated metadata file has both moved (from `data.json` to `metadata/data.json`) as well as changed formats for 1.0.0, as rewriting this whole project made things a little more efficient at the cost of trying to change around things. This is the _only_ time this change in both location and file format will happen, and there _should_ be no more breaking changes in this format for the foreseeable future.
