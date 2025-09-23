@@ -1,16 +1,19 @@
-There are two ways you can run this. The first is via the [Releases](https://github.com/ladyisatis/OnePaceOrganizer/releases) page, and use either the `OnePaceOrganizer-gui` ones if you prefer a user interface, or `OnePaceOrganizer-cli` ones if you prefer in the Terminal/Command Line.
+## Step 1 (From Release)
 
-The other is through Python 3.13+. Run the following from the `OnePaceOrganizer` directory:
+Get the latest release from the [Releases](https://github.com/ladyisatis/OnePaceOrganizer/releases) page, and use either the `OnePaceOrganizer-gui` ones if you prefer a user interface, or `OnePaceOrganizer-cli` ones if you prefer in the Terminal/Command Line.
 
-**Qt GUI:** `.\scripts\run.ps1 gui`
+## Step 1 (From Source)
 
-**Terminal UI:** `.\scripts\run.ps1 console`
+The other is through the [uv package manager](https://docs.astral.sh/uv/getting-started/installation/) and Python 3.13+. If you do not have Python installed, you can install Python via `uv python install` which will lead into the next steps.
 
-After executing it:
-
-1. Create a folder containing nothing except the `.mkv` (or `.mp4`) files. By default, it'll assume you've made a folder named `in` in the same directory as the `.exe` (if using Windows release) or one folder up from `src`.
-2. Extract the `.zip` and run the `.exe` on Windows, or via Python via the instructions above.
+1. Create a folder containing nothing except the `.mkv` (or `.mp4`) files.
+2. Open PowerShell and `cd` to the One Pace Organizer folder where `main.py` resides, then run the program via one of three ways:
+  - **Qt GUI:** `uv run main.py gui`
+  - **Console UI:** `uv run main.py console`
+  - **Headless/Non-Interactive:** `uv run main.py headless`
 3. There will be a wizard to guide you through the steps on the console version, _or_ options to help guide you in the GUI version.
+
+## Step 2
 
 The first step in the console version will ask for the folder you made in step 1.
 
