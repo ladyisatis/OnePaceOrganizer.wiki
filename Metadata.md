@@ -8,11 +8,12 @@ The metadata is updated [four times per day](https://github.com/ladyisatis/OnePa
 For additional data that this program uses:
 
 - [One Pace Subtitles' title.properties](https://raw.githubusercontent.com/one-pace/one-pace-public-subtitles/refs/heads/main/main/title.properties) for `originaltitle` properties, matching the title in the video files.
-- [Posters for both One Pace itself and all arcs](https://github.com/ladyisatis/OnePaceOrganizer/tree/main/data/posters) (`data/posters`)
-- [Season/Arc information](https://github.com/ladyisatis/OnePaceOrganizer/blob/main/data/seasons.yml) (`data/seasons.yml`)
-- [One Pace Show information](https://github.com/ladyisatis/OnePaceOrganizer/blob/main/data/tvshow.yml) (`data/tvshow.yml`)
+- [Posters for both One Pace itself and all arcs](https://github.com/ladyisatis/OnePaceOrganizer/tree/main/posters) (`posters`)
+  - Credit: [piratezekk on Reddit](https://www.reddit.com/user/piratezekk)
+- [Season/Arc information](https://github.com/ladyisatis/OnePaceOrganizer/blob/main/metadata/arcs.yml) (`metadata/arcs.yml`)
+- [One Pace Show information](https://github.com/ladyisatis/OnePaceOrganizer/blob/main/metadata/tvshow.yml) (`metadata/tvshow.yml`)
 
-## YAML (data/episodes)
+## YAML (metadata/episodes/*.yml, metadata/arcs.yml, metadata/tvshow.yml)
 
 Metadata is provided in YAML format. Each YAML file is the CRC32 with the .yml extension, e.g. `E5F09F49.yml`.
 
