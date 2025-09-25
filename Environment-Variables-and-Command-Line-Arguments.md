@@ -27,7 +27,7 @@
 | --plex-remember | OPO_PLEX_REMEMBER | Remember Plex Credentials | false |
 | - | OPO_PLEX_SERVER_BASEURL | Plex Server Base URL | |
 | - | OPO_PLEX_SERVER_TOKEN | Plex Server Token | |
-| --plex-wait-secs | OPO_ | Number of seconds to wait for file transfers (headless mode only) | 300 |
+| --plex-wait-secs | OPO_PLEX_WAIT_SECS | Number of seconds to wait for file transfers (headless mode only) | 300 |
 
 ## --filename-tmpl / OPO_FILENAME_TMPL
 
