@@ -1,1 +1,1 @@
-see: https://github.com/ladyisatis/one-pace-metadata?tab=readme-ov-file#metadata-updater 
+This page has moved to: https://github.com/ladyisatis/one-pace-metadata?tab=readme-ov-file#one-pace-metadata
