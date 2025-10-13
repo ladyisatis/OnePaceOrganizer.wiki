@@ -1,4 +1,4 @@
-When looking for posters and backgrounds to add to either Plex or Jellyfin, the Organizer will look in the following locations. It's recommended these be .png for the best compatibility with both, and filenames in the example will end with `.png` as an example, but this also supports the following: .png, .apng, .avif, .gif, .jpg, .jpeg, .webp"
+When looking for posters and backgrounds to add to either Plex or Jellyfin, the Organizer will look in the following locations. It's recommended these be .png for the best compatibility with both, and filenames in the example will end with `.png` as an example, but this also supports the following: .png, .apng, .avif, .gif, .jpg, .jpeg, .webp
 
 ## Series
 
